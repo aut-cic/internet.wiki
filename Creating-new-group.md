@@ -22,6 +22,14 @@ The group name column has the following meaning, if the new group called `DemoGr
 | DemoGroup-H2 | When user consumes his/her weekly traffic and enters monthly |
 | DemoGroup-H3 |When user consumes his/her monthly traffic and enters penalty |
 
+
+```sql
+insert into radgroupreply (groupname, attribute, op, value) values ('Parham', 'Mikrotik-Rate-Limit', ':=', '100M/100M');
+insert into radgroupreply (groupname, attribute, op, value) values ('Parham-H1', 'Mikrotik-Rate-Limit', ':=', '30M/30M');
+insert into radgroupreply (groupname, attribute, op, value) values ('Parham-H2', 'Mikrotik-Rate-Limit', ':=', '10M/10M');
+insert into radgroupreply (groupname, attribute, op, value) values ('Parham-H2', 'Mikrotik-Rate-Limit', ':=', '5M/5M');
+```
+
 4. Just restart the `celery` and `freeradius` services:
 
 ```bash
