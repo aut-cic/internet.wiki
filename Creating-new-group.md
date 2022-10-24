@@ -6,6 +6,8 @@ At the end, the group name should be the same as the LDAP group name.
 
 ```sql
 insert into radpackages (groupname, daily_volume, weekly_volume, monthly_volume, priority, `session`) values ('Parham', 10, 50, 120, 320, 3);
+
+delete from radpackages where groupname = 'Parham';
 ```
 
 3. Download and upload speeds are set in the `radgroupreply` table. For each group, you need to add 4 rows into that table.
