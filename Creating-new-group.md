@@ -1,7 +1,8 @@
 1. First, you need to create the group in LDAP. Please pay attention to characters, they are case-sensitive.
 
 2. Add new group into `radpackages` table. This table contains group name, daily traffic, weekly traffic, monthly traffic, priority and number of sessions.
-Traffics are in Gigabytes, and priorities are useful when the user has multiple LDAP groups (we select group with lower number in priority field).
+Traffics are in Gigabytes, priorities are useful when the user has multiple LDAP groups (we select group with lower number in priority field),
+and sessions indicates number of concurrent sessions for each user in this group.
 At the end, the group name should be the same as the LDAP group name.
 
 ```sql
